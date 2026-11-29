@@ -39,27 +39,6 @@ I am a software development student focused on building functional, modern websi
 ![AI Workflow](https://img.shields.io/badge/AI_Driven_Workflow-8A2BE2?style=for-the-badge)
 
 ---
-
-### Featured Projects
-
-#### 1. StockManager — Supermarket Inventory & Expiration Tracking SaaS
-A full-stack web application designed for retail and supermarket inventory management, specifically engineered to track stock levels and prevent product expiration losses.
-* **Key Features:** Real-time inventory tracking, automated expiration alert notifications, integrated payment gateway, and user management.
-* **Tech Stack:** HTML5, CSS3, JavaScript, Google Firebase (Backend, Auth, Database), Netlify.
-
-[![Live Application](https://img.shields.io/badge/LIVE_APPLICATION-OPEN_SITE-00C7B7?style=for-the-badge&logo=netlify&logoColor=black)](https://productsmanaged.netlify.app/)
-![Status](https://img.shields.io/badge/CODE-PRIVATE_/_PROPRIETARY-333333?style=for-the-badge&logo=github&logoColor=white)
-
-<br>
-
-#### 2. CarCare — B2B2C Vehicle Maintenance & White-Label Partner Platform
-A dual-purpose vehicle maintenance tracker and customer retention ecosystem connecting car owners with automotive repair shops.
-* **Key Features:** Tracks essential vehicle maintenance schedules (oil changes, servicing, etc.), features a subscription-based partner network for promoted mechanics, and supports **White-Label customization** (custom branding, logo, and exclusive promotional offers) for automotive businesses to drive customer retention.
-* **Tech Stack:** Dart, Flutter, Google Firebase.
-
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT_(PRE--LAUNCH)-FF8C00?style=for-the-badge)
-![Code](https://img.shields.io/badge/CODE-PRIVATE_/_COMMERCIAL-333333?style=for-the-badge&logo=github&logoColor=white)
-
 > *To protect commercial intellectual property, the source code for my production applications is hosted in private repositories. Code walkthroughs and architecture demonstrations are gladly provided upon request.*
 
 ---
