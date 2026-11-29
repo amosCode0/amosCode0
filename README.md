@@ -39,9 +39,6 @@ I am a software development student focused on building functional, modern websi
 ![AI Workflow](https://img.shields.io/badge/AI_Driven_Workflow-8A2BE2?style=for-the-badge)
 
 ---
-> *To protect commercial intellectual property, the source code for my production applications is hosted in private repositories. Code walkthroughs and architecture demonstrations are gladly provided upon request.*
-
----
 
 ### Contact
 
