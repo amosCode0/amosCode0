@@ -1,7 +1,7 @@
 # I'm Angelos
 **Software Development Student | Web & Application Developer**
 
-I am a software development student focused on building functional, modern websites, cross-platform applications, and interactive projects. My approach to programming is strictly hands-on: I learn by designing, building, and deploying my own independent, business-oriented projects from scratch.
+I am a software development student focused on building functional, modern websites, cross-platform applications, and interactive projects. My approach to programming is strictly hands-on: I learn by designing, building, and deploying my own independent, business-oriented projects.
 
 ### Technical Overview
 
