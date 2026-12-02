@@ -1,5 +1,6 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=A1A1AA&center=true&vCenter=true&width=500&lines=Web+%26+Application+Developer;Building+Real-World+Software" />
+  
 </div>
 ## About Me
 
