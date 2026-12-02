@@ -1,9 +1,9 @@
-# I'm Angelos
+ I'm Angelos
 **Software Development Student | Web & Application Developer**
 
 I am a software development student focused on building functional, modern websites, cross-platform applications, and interactive projects. My approach to programming is strictly hands-on: I learn by designing, building, and deploying my own independent, business-oriented projects.
 
-### Technical Overview
+ Technical Overview
 
 * **Web & Mobile Development:** Strong proficiency in **HTML5**, **CSS3**, and **JavaScript** for building responsive web applications, alongside **Dart & Flutter** for cross-platform application development. Working knowledge of **Java** for object-oriented software and **Unity** for interactive development.
 * **Backend, Payments & Databases:** Solid foundation in back-end logic, real-time notifications, payment system integration, and database management utilizing **Google Firebase** and **MySQL / MySQL Workbench**.
@@ -12,34 +12,53 @@ I am a software development student focused on building functional, modern websi
 
 ---
 
-### Technologies & Tools
+Technical Overview
 
-**Web, Mobile & Engines:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-
-**Databases, Cloud & Deployment:**  
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=black)
-
-**Hardware & IoT:**  
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32_/_ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-**Systems, Workflow & AI:**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![AI Workflow](https://img.shields.io/badge/AI_Driven_Workflow-8A2BE2?style=for-the-badge)
+- **Web & Application Development:** Responsive web applications, cross-platform mobile development, desktop software and interactive projects.
+- **Backend & Databases:** Firebase, MySQL, real-time synchronization, notifications and payment system integration.
+- **Hardware & IoT:** Arduino, ESP8266 and ESP32 hardware-software integration.
+- **Systems & Workflow:** Linux environments, version control, AI-assisted development, debugging and rapid prototyping.
 
 ---
 
-### Contact
+ Technologies & Tools
 
-* **Email: moscholiosangelos@gmail.com
+**Web & Mobile**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Desktop & Software**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
+
+**Databases, Cloud & Deployment**
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=black)
+
+**Hardware & IoT**
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32%20%2F%20ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
+
+**Systems & Development Workflow**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![AI](https://img.shields.io/badge/AI_Assisted_Development-52525B?style=flat-square)
+
+
+---
+
+ Contact
+
+*Email: moscholiosangelos@gmail.com
