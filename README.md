@@ -31,7 +31,7 @@ Software development student focused on web, mobile and desktop applications. I 
 
 **Additional Experience**
 
-ESP32 · ESP8266 · PySide6 · Payment Integration · AI-assisted Development
+ESP32 · ESP8266 · PySide6 · Payment Integration 
 
 ---
 
